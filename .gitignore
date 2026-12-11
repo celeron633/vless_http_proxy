@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+config.json
+logs/
+.runtime/
+chrome-profile/
+backups/
+interop/vendor/
+interop/source/
+interop/artifacts/
+.tests-*/

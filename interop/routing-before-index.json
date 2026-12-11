@@ -1,0 +1,70 @@
+{
+  "default": "direct",
+  "resolve_domains": false,
+  "rules": [
+    {
+      "action": "direct",
+      "domains": [
+        "localhost"
+      ],
+      "domain_suffixes": [
+        "shkp.com"
+      ],
+      "cidrs": [
+        "127.0.0.0/8",
+        "192.168.0.0/16",
+        "10.0.0.0/8",
+        "172.16.0.0/12",
+        "::1/128"
+      ]
+    },
+    {
+      "action": "proxy",
+      "geosite": [
+        "openai"
+      ]
+    },
+    {
+      "action": "proxy",
+      "domain_suffixes": [
+        "chatgpt.com",
+        "openai.com",
+        "oaistatic.com",
+        "oaiusercontent.com",
+        "oaistatsig.com",
+        "openaimerge.com",
+        "cursor.sh",
+        "cursor.com",
+        "cursor-cdn.com",
+        "cursorapi.com",
+        "cursorvm.com",
+        "auth.openai.com",
+        "ct.sendgrid.net",
+        "intercom.io",
+        "intercomcdn.com",
+        "workos.com",
+        "workoscdn.com"
+      ]
+    },
+    {
+      "action": "proxy",
+      "domains": [
+        "challenges.cloudflare.com",
+        "js.stripe.com",
+        "workos.imgix.net",
+        "humb.apple.com",
+        "rum.browser-intake-datadoghq.com",
+        "o207216.ingest.sentry.io",
+        "o33249.ingest.sentry.io",
+        "accounts.spacexsi.com",
+        "auth.grok.com",
+        "auth.grokusercontent.com",
+        "auth.grokipedia.com",
+        "accounts.spacex.ai",
+        "accounts.x.ai",
+        "anysphere-binaries.s3.us-east-1.amazonaws.com"
+      ]
+    }
+  ],
+  "geosite_file": "rules/geosite.dat"
+}

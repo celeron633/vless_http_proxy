@@ -1,0 +1,14 @@
+{
+  "tested_at": "2026-12-10T14:02:04.183991+00:00",
+  "python": "3.14.6",
+  "scenario": "Synthetic 10000 suffixes, alternating last-entry hit and miss; no DNS/network; median of 3 runs",
+  "suffixes": 10000,
+  "queries_per_run": 2000,
+  "build_ms": 91.181,
+  "linear_us_per_query": 389.279,
+  "trie_without_cache_us_per_query": 10.613,
+  "warm_lru_us_per_query": 9.654,
+  "uncached_speedup": 36.68,
+  "all_decisions_equal": true,
+  "note": "This measures routing lookup, not end-to-end proxy throughput or Xray performance."
+}

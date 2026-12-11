@@ -1,0 +1,9 @@
+{
+  "tested_at": "2026-12-10T13:38:42+00:00",
+  "target_connections": 2048,
+  "handshake_concurrency": 256,
+  "passed": false,
+  "failure": "ConnectionResetError during client TLS handshake; TaskGroup cancelled remaining clients",
+  "root_cause": "Not established; local origin and Xray are part of this benchmark",
+  "verified_alternative": "concurrency-2048.json: 2048 concurrent tunnels with 64 concurrent handshakes passed without retries"
+}

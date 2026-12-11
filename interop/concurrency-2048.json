@@ -1,0 +1,23 @@
+{
+  "tested_at": "2026-12-10T13:39:26.892743+00:00",
+  "python": "3.14.6",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "xray_test_server": "26.11.9",
+  "proxy_process": "managed run.py (production entrypoint)",
+  "connections": 2048,
+  "handshake_concurrency": 64,
+  "peak_simultaneous_origin_connections": 2048,
+  "successful_tunnels": 2048,
+  "failed_tunnels": 0,
+  "bytes_per_tunnel_per_round": 16384,
+  "rounds": 3,
+  "bidirectional_payload_bytes": 201326592,
+  "all_payloads_verified": true,
+  "overflow_returns_503": true,
+  "establishment_seconds": 4.493,
+  "echo_and_close_seconds": 1.858,
+  "aggregate_echo_mib_per_second": 103.32,
+  "handshake_median_seconds": 0.127,
+  "handshake_max_seconds": 0.187,
+  "scope": "Local loopback benchmark including Python client/origin, Python proxy and Xray server; not WAN throughput"
+}

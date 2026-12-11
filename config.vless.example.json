@@ -1,0 +1,31 @@
+{
+  "listen": {
+    "host": "127.0.0.1",
+    "port": 8099
+  },
+  "server": {
+    "name": "original-vless-tls",
+    "host": "server.example.com",
+    "port": 443,
+    "uuid": "00000000-0000-4000-8000-000000000001",
+    "tls": {
+      "server_name": "server.example.com",
+      "ca_file": null,
+      "alpn": []
+    },
+    "client_fingerprint": "python",
+    "udp": true,
+    "vision": false
+  },
+  "routing_file": "routing.json",
+  "timeouts": {
+    "connect": 15,
+    "headers": 15,
+    "idle": 300
+  },
+  "limits": {
+    "header_bytes": 65536,
+    "max_connections": 2048
+  },
+  "log_level": "INFO"
+}

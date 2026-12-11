@@ -1,0 +1,48 @@
+{
+  "tested_at": "2026-12-10T14:10:15.911655+00:00",
+  "python": "3.14.6",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "openssl": "OpenSSL 3.5.7 9 Jun 2026",
+  "command": "python -m unittest discover -s tests -v",
+  "tests": 127,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "seconds": 50.371,
+  "xray_test_server": "26.11.9",
+  "xray_archive_sha256": "1262522266337b824f07beb8e1375786b437683b3890105469088f8e17e0a69d",
+  "runtime_requires_xray": false,
+  "checks": [
+    "VLESS wire format and UUID validation",
+    "Vision split/coalesced/malformed frames",
+    "Xray TCP echo and half-close",
+    "TLS 1.3 two-way DIRECT with 2 MiB echo and SHA-256 comparison",
+    "TLS 1.2 2 MiB echo without DIRECT",
+    "Outer TLS and raw TCP arbitrary fragmentation",
+    "HTTP direct/proxy/block and PAC",
+    "64 concurrent HTTPS CONNECT requests",
+    "Invalid UUID probe failover",
+    "Certificate trust and hostname rejection",
+    "Non-Vision VLESS/TLS",
+    "Routing and PAC parity",
+    "Background lifecycle, concurrency and PID reuse protection",
+    "YAML import validation and settings preservation",
+    "python -S run.py --check",
+    "GeoSite binary parsing, attributes, checksum update, frozen snapshots, actual OpenAI group routing and Node.js PAC parity",
+    "Automatic bootstrap of missing GeoSite, no-network reuse, failure handling and concurrent no-overwrite publication",
+    "Startup-only GeoSite reads and PAC compilation; suffix Trie, keyword AC, LRU and DNS TTL correctness; preservation of previous routes",
+    "Explicit Vision toggle and legacy flow validation; real Xray original VLESS over TLS 1.2/TLS 1.3/plain TCP, 2 MiB echo, half-close and mixed-mode failover"
+  ],
+  "limitations": [
+    "No Chrome/uTLS fingerprint emulation",
+    "HTTP TCP ingress only; no UDP/XUDP",
+    "No REALITY, WebSocket or gRPC",
+    "Real production node not tested: user supplied placeholders only"
+  ],
+  "raw_test_log": "artifacts/test-results.txt",
+  "xray_log": "artifacts/xray-server.log",
+  "concurrency_reports": [
+    "concurrency-1024.json",
+    "concurrency-2048.json"
+  ]
+}

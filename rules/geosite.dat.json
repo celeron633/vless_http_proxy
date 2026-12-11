@@ -1,0 +1,12 @@
+{
+  "repository": "v2fly/domain-list-community",
+  "release": "20261210040053",
+  "sha256": "acd4b662cda2127a2053473461a81cdc5c0ab0e3e1bfdb131707b2b08fb458fd",
+  "downloaded_at": "2026-12-10T13:47:02.794448+00:00",
+  "bytes": 2433644,
+  "available_groups": 1561,
+  "validated_groups": {
+    "openai": 29
+  },
+  "source": "https://github.com/v2fly/domain-list-community/releases/download/20261210040053/dlc.dat"
+}

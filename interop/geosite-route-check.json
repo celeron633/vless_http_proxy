@@ -1,0 +1,57 @@
+[
+  {
+    "host": "chatgpt.com",
+    "action": "proxy",
+    "reason": "domain_suffix:chatgpt.com"
+  },
+  {
+    "host": "ws.chatgpt.com",
+    "action": "proxy",
+    "reason": "domain_suffix:chatgpt.com"
+  },
+  {
+    "host": "chat.com",
+    "action": "proxy",
+    "reason": "domain_suffix:chat.com"
+  },
+  {
+    "host": "sora.com",
+    "action": "proxy",
+    "reason": "domain_suffix:sora.com"
+  },
+  {
+    "host": "files.oaiusercontent.com",
+    "action": "proxy",
+    "reason": "domain_suffix:oaiusercontent.com"
+  },
+  {
+    "host": "openaiapi-site.azureedge.net",
+    "action": "proxy",
+    "reason": "domain:openaiapi-site.azureedge.net"
+  },
+  {
+    "host": "chatgpt-async-webps-prod-westus-123.webpubsub.azure.com",
+    "action": "proxy",
+    "reason": "domain_regex:^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
+  },
+  {
+    "host": "chatgpt.livekit.cloud",
+    "action": "proxy",
+    "reason": "domain_suffix:chatgpt.livekit.cloud"
+  },
+  {
+    "host": "challenges.cloudflare.com",
+    "action": "proxy",
+    "reason": "domain:challenges.cloudflare.com"
+  },
+  {
+    "host": "chatgpt.com.evil.test",
+    "action": "direct",
+    "reason": "default"
+  },
+  {
+    "host": "www.cloudflare.com",
+    "action": "direct",
+    "reason": "default"
+  }
+]
